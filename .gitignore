@@ -1,0 +1,8 @@
+# Compiled C++ files
+*.exe
+*.out
+*.o
+
+# IDE files
+.vscode/
+.idea/
